@@ -1,0 +1,1 @@
+I think this can be used to try and define terms and words used as a team to make reading the groups project easier for those not working on it to understand what is happening.
